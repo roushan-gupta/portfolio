@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roushan Kumar | Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Roushan Kumar, aspiring software developer skilled in Python, Java, React, Node.js, and Machine Learning.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav class="navbar glass">
+        <a href="#home" class="logo">Roushan.</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content fade-in-up">
+                <span class="greeting">Hi there, I'm</span>
+                <h1 class="gradient-text typing-effect" data-words='["Roushan Kumar"]'>Roushan Kumar</h1>
+                <h2 class="role">Aspiring Software Developer</h2>
+                <p class="bio-short">
+                    Aspiring Software Developer with hands-on internship experience in web application development.
+                    Skilled in Python, Java, React, Node.js, and SQL with knowledge of REST APIs and Machine Learning.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-image fade-in-up" style="animation-delay: 0.2s;">
+                <div class="portrait-placeholder">
+                    <img src="rk.jpg" alt="Profile Picture" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section-reveal">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="about-content glass">
+                <p>
+                    I am currently pursuing Master of Computer Applications (MCA) from Cochin University of Science
+                    and Technology with a CGPA of 7.55.
+                </p>
+                <p>
+                    I completed my Bachelor of Computer Applications (BCA) from Veer Kunwar Singh University with
+                    67.8%.
+                </p>
+                <p>
+                    I have internship experience as a Software Development Intern at Corestone Innovations, where I
+                    worked on developing and maintaining web applications using React and Node.js.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section-reveal">
+            <div class="section-header">
+                <h2>My Skills</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card glass">
+                    <h3>Programming</h3>
+                    <p>Python, Java (Core), C</p>
+                </div>
+
+                <div class="skill-card glass">
+                    <h3>Web Development</h3>
+                    <p>HTML5, CSS3, JavaScript, ReactJS, NodeJS</p>
+                </div>
+
+                <div class="skill-card glass">
+                    <h3>Databases</h3>
+                    <p>MySQL, MongoDB</p>
+                </div>
+
+                <div class="skill-card glass">
+                    <h3>Tools</h3>
+                    <p>Git, GitHub, VS Code, Jupyter Notebook</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section-reveal">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="project-grid">
+                <div class="project-card glass">
+                    <div class="project-info">
+                        <h3>GreenCity Intelligence</h3>
+                        <p>
+                            Developed a full-stack pollution monitoring system using Flask and MySQL with secure
+                            authentication and real-time AQI tracking.
+                        </p>
+                        <p>
+                            Integrated OpenAQ and WAQI APIs and implemented ML-based AQI prediction using Linear
+                            Regression.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card glass">
+                    <div class="project-info">
+                        <h3>Fake News Detection System</h3>
+                        <p>
+                            Built a machine learning model using Python and Scikit-learn to classify fake and real
+                            news.
+                        </p>
+                        <p>
+                            Used TF-IDF feature extraction and improved accuracy through model tuning and evaluation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section-reveal">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="contact-container glass">
+                <div class="contact-text">
+                    <p>
+                        I am currently looking for entry-level opportunities. Feel free to contact me.
+                    </p>
+                    <p>Email: roushankumar.mohania@gmail.com</p>
+                    <p>Phone: +91 9128177058</p>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/roushan-gupta"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/roushangupta11/"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed & Built by Roushan Kumar</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
